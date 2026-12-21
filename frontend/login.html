@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in - BlogSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container"><nav class="navbar" id="navbar" aria-label="Main"></nav></div></header>
+  <main class="container">
+    <div class="auth-wrap card">
+      <h1>Welcome back</h1>
+      <p class="page-sub">Log in to write posts and comment.</p>
+      <div id="formAlert" class="alert alert-error" role="alert" hidden></div>
+      <form id="loginForm" novalidate>
+        <div class="field"><label for="email">Email</label>
+          <input class="input" type="email" id="email" autocomplete="email" required>
+          <div class="field-error" id="emailError"></div></div>
+        <div class="field"><label for="password">Password</label>
+          <input class="input" type="password" id="password" autocomplete="current-password" required>
+          <div class="field-error" id="passwordError"></div></div>
+        <button type="submit" class="btn btn-primary btn-block">Log in</button>
+      </form>
+      <p class="auth-switch">New here? <a href="register.html">Create an account</a></p>
+    </div>
+  </main>
+  <footer class="footer">BlogSpace &ndash; Thiranex internship project</footer>
+  <script src="js/auth.js"></script>
+
+</body>
+</html>

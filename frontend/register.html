@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register - BlogSpace</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="container"><nav class="navbar" id="navbar" aria-label="Main"></nav></div></header>
+  <main class="container">
+    <div class="auth-wrap card">
+      <h1>Create your account</h1>
+      <p class="page-sub">It takes less than a minute.</p>
+      <div id="formAlert" class="alert alert-error" role="alert" hidden></div>
+      <form id="registerForm" novalidate>
+        <div class="field"><label for="name">Name</label>
+          <input class="input" id="name" autocomplete="name" maxlength="100" required>
+          <div class="field-error" id="nameError"></div></div>
+        <div class="field"><label for="email">Email</label>
+          <input class="input" type="email" id="email" autocomplete="email" required>
+          <div class="field-error" id="emailError"></div></div>
+        <div class="field"><label for="password">Password</label>
+          <input class="input" type="password" id="password" autocomplete="new-password" required>
+          <div class="field-hint">At least 8 characters, with a letter and a number.</div>
+          <div class="field-error" id="passwordError"></div></div>
+        <div class="field"><label for="confirmPassword">Confirm password</label>
+          <input class="input" type="password" id="confirmPassword" autocomplete="new-password" required>
+          <div class="field-error" id="confirmPasswordError"></div></div>
+        <button type="submit" class="btn btn-primary btn-block">Create account</button>
+      </form>
+      <p class="auth-switch">Already registered? <a href="login.html">Log in</a></p>
+    </div>
+  </main>
+  <footer class="footer">BlogSpace &ndash; Thiranex internship project</footer>
+  <script src="js/auth.js"></script>
+
+</body>
+</html>
